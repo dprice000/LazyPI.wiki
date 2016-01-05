@@ -15,4 +15,4 @@ An interface will be created to house all of the calls relevant to a controller.
 
 **Static Objects -** those objects which create a general interact for unknown objects will use the plural form of the controller it exposes. (ex. AFElements)
 
-**Controller Interface -** the interfaces for interacting with a specific controller will use the singular form of the controller it exposes prefixed by and 'I' (ex. IAFElement)
+**Controller Interface -** the interfaces for interacting with a specific controller will use the singular form of the controller it exposes prefixed by an 'I' (ex. IAFElement)
