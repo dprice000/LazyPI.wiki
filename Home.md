@@ -1,5 +1,8 @@
 ## Summary
-Lazy PI started out as a simple tool for deserializing PI objects. Since then the goals of this project have evolved. In the future, a set of objects will be created to facilitate lazy loading and a more object oriented design. Lazy loading helps limit the number of calls WebAPI to only those objects that are needed.
+Lazy PI started out as a simple tool for deserializing PI objects. Since then the goals of this project have evolved. In the future, a set of objects will be created to facilitate lazy loading and a more object oriented design. Users will use the data objects provided as if they were working with the AFSDK. 
+
+## Creating Context
+Traditionally, WebAPIs only provide a list of miscellaneous functions pertaining to each data object for a domain. It is up to the developer to determine how to make use of these calls. This leads to an unorchestrated mess of API calls. This solution prepackages these calls into lazy objects providing the developer with an API that feels more natural and object oriented.  
 
 ## Object Outline
 Objects are designed around the different "controllers" included in the PI WebAPI. For those familiar with the AF SDK, LazyPI should feel familiar. To do this the objects outlined in the paragraphs below have been designed to follow a similar pattern.  
