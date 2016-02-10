@@ -1,0 +1,5 @@
+Two types of unit tests will be created. There will be unit test for testing the general lazy objects, and there will be tests for testing the interface implementations.
+
+Lazy objects will be tested on there ability to provided relevant data about a specific AF data object. Lazy objects should have tests which check the functionality of each child lazy object and also tests for checking that data stays relevant over time. Relevance of the data held in a data object can be rated on its ability to update AF after it receives a change. A stub interface will be created to mimic interactions with the data services.
+
+Interfaces will be tested to insure that all CRUD transactions are operating correctly. These tests will simply create an instance of the interface to be tested and call each of it's methods in a logical order. Testing that illogical interactions fail properly will also be important.
