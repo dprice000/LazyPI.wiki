@@ -7,6 +7,8 @@ Creating a new connection to the WebAPI required a number of pieces to configure
 
 `WebAPIConnection conn = new WebAPIConnection(AuthType.Basic, "MyHost", "Username", "Password");`
 
+### Basic Interaction
+
 After creating a connection we will need to find the AFServer that will be used. Each AFServer will have a list of Databases associated with it. We can request the database that we want to work with and begin requesting the AFObjects that we expect to work with.
 
 `AFServer server = AFServer.Find(conn, "AFServerName");
