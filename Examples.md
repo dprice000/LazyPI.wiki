@@ -1,1 +1,17 @@
-To be filled out.
+### Initializing Connection
+Creating a new connection to the WebAPI required a number of pieces to configure the initial connection.
+* **AuthType -** Which form of authentication is being used (ex. Basic, Kerberos)
+* **Hostname -** Provide the name or IP of the machine that hosts the WebAPI
+* **Username -** Required for basic authentication
+* **Password -** Required for basic authentication
+
+`WebAPIConnection conn = new WebAPIConnection(AuthType.Basic, "MyHost", "Username", "Password");`
+
+After creating a connection we will need to find the AFServer that will be used. Each AFServer will have a list of Databases associated with it. We can request the database that we want to work with and begin requesting the AFObjects that we expect to work with.
+
+`AFServer server = AFServer.Find(conn, "AFServerName");
+AFDatabase AFDB = server.Databases["AFDatabaseName"];
+AFElement ele = AFDB.Elements["ElementName"];
+AFAttribute attr = ele.Attributes["Name"];
+AFValue val = attr.GetValue();`
+
