@@ -20,6 +20,7 @@ After creating a connection we will need to find the AFServer that will be used.
 ### EventFrames
 
 **Create EventFrame**
+
     AFEventFrame frame = new AFEventFrame();
     frame.Name = "My EventFrame";
     frame.Description = "Example Frame";
@@ -27,11 +28,13 @@ After creating a connection we will need to find the AFServer that will be used.
     AFDB.CreateEventFrame(frame);
 
 **Update EventFrame**
+
     frame.Name = "Renamed EventFrame";
     frame.EndTime = DateTime.UtcNow;
     frame.CheckIn();
 
 **Delete EventFrame**
+
 Deleting a frame makes use of one of the exposed static methods. A connection object will be required because static methods have no connection context.    
 
     AFEventFrame.Delete(conn, frame.ID);
