@@ -37,4 +37,5 @@ After creating a connection we will need to find the AFServer that will be used.
 
 Deleting a frame makes use of one of the exposed static methods. A connection object will be required because static methods have no connection context.    
 
-    AFEventFrame.Delete(conn, frame.ID);
+    frame.Delete();
+    frame.CheckIn();
