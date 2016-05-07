@@ -22,25 +22,29 @@ After creating a connection we will need to find the AFServer that will be used.
 **Create Element**
 
 Create Element at AFDatabase level
-    AFElement newEle = new AFElement();
-    newEle.Name = "My new element";
-    newEle.Description = "Creating new element";
-    AFDB.Elements.Add(newEle);
-    AFDB.CheckIn();
+
+     AFElement newEle = new AFElement();
+     newEle.Name = "My new element";
+     newEle.Description = "Creating new element";
+     AFDB.Elements.Add(newEle);
+     AFDB.CheckIn();
 
 Create element as child of existing element
-    AFElement childEle = new AFElement();
-    childEle.Name = "Child";
-    childEle.Description = "A child element";
-    newEle.Elements.Add(childEle);
-    newEle.Checking
+
+     AFElement childEle = new AFElement();
+     childEle.Name = "Child";
+     childEle.Description = "A child element";
+     newEle.Elements.Add(childEle);
+     newEle.Checking
 
 **Change Element**
-childEle.Name = "New Element Name";
-childEle.CheckIn();
+
+     childEle.Name = "New Element Name";
+     childEle.CheckIn();
 
 **Delete Element**
-childEle.Delete();
+
+     childEle.Delete();
 
 ### EventFrames
 
