@@ -35,7 +35,7 @@ Create element as child of existing element
      childEle.Name = "Child";
      childEle.Description = "A child element";
      newEle.Elements.Add(childEle);
-     newEle.Checking
+     newEle.CheckIn();
 
 **Change Element**
 
